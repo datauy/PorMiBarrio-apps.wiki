@@ -1,7 +1,8 @@
 **Pre-requisitos:**
 
 Tener nodejs y npm instalados para añadir módulos
-sudo apt-get install nodejs
+
+**sudo apt-get install nodejs**
 
 **sudo apt-get install npm**
 
