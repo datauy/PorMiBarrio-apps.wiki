@@ -1,6 +1,6 @@
 **Pre-requisitos:**
 
-- Tener npm instalado para añadir módulos
+- Tener nodejs y npm instalados para añadir módulos
 
 **sudo apt-get install nodejs**
 
@@ -17,3 +17,27 @@
 
 **sudo npm install -g gulp**
 
+
+
+**Para instalar y ejecutar la aplicación en modo desarrollo en un pc:**
+
+- clonar este repositorio en la ubicación deseada
+- luego:
+
+**npm install (en caso de problema de permisos ejecutar con sudo)**
+
+**bower install**
+
+**gulp --build**
+
+**ionic serve**
+
+
+**Para crear una versión para android:**
+
+cordova platform add android@4.1.1
+cordova plugin add cordova-plugin-whitelist
+cordova plugin add cordova-plugin-geolocation
+cordova plugin add cordova-plugin-camera
+cordova plugin add cordova-plugin-crosswalk-webview@1.2.0
+ionic build android
