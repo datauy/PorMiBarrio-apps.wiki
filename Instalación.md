@@ -3,7 +3,7 @@
 - clonar este repositorio en la ubicación deseada
 - luego, parado en la raíz del directorio del repositorio clonado:
 
-**npm install (en caso de problema de permisos ejecutar con sudo)**
+**npm install** (en caso de problema de permisos ejecutar con **sudo**)
 
 **bower install**
 
