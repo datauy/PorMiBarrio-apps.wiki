@@ -33,11 +33,16 @@
 **ionic serve**
 
 
-**Para crear una versión para android:**
+Para crear una versión para android:
 
-cordova platform add android@4.1.1
-cordova plugin add cordova-plugin-whitelist
-cordova plugin add cordova-plugin-geolocation
-cordova plugin add cordova-plugin-camera
-cordova plugin add cordova-plugin-crosswalk-webview@1.2.0
-ionic build android
+**cordova platform add android@4.1.1**
+
+**cordova plugin add cordova-plugin-whitelist**
+
+**cordova plugin add cordova-plugin-geolocation**
+
+**cordova plugin add cordova-plugin-camera**
+
+**cordova plugin add cordova-plugin-crosswalk-webview@1.2.0**
+
+**ionic build android**
