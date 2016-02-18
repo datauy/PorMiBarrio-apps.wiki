@@ -1,12 +1,13 @@
 **Pre-requisitos:**
 
-Tener nodejs y npm instalados para añadir módulos
+- Tener nodejs y npm instalados para añadir módulos
 
 **sudo apt-get install nodejs**
 
 **sudo apt-get install npm**
 
-tener cordova, ionic, bower y gulp instalados globalmente:
+
+- Tener cordova, ionic, bower y gulp instalados globalmente:
 
 **sudo npm install -g cordova**
 
