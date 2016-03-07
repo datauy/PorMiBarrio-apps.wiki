@@ -8,6 +8,8 @@ Para crear una versión para android:
 
 **cordova plugin add cordova-plugin-camera**
 
+**cordova plugin add cordova-plugin-filepath**
+
 **cordova plugin add cordova-plugin-crosswalk-webview@1.2.0**
 
 **ionic build android**
