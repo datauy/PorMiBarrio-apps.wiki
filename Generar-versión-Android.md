@@ -12,6 +12,8 @@ Para crear una versión para android:
 
 **cordova plugin add cordova-plugin-file-transfer**
 
+**cordova plugin add https://github.com/litehelpers/Cordova-sqlite-storage.git**
+
 **cordova plugin add cordova-plugin-crosswalk-webview@1.2.0**
 
 **ionic build android**
