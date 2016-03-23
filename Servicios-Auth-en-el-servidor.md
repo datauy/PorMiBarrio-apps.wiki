@@ -10,6 +10,7 @@ OK: {"name" => "<nombre>"}
 Error: {"error" => 1}
 
 **SIGN UP:**
+
 url: auth/ajax/forgot_password
 Parámetros:
 form_email (email válido, ahora no estamos haciendo nada más que validar @ .algo, pero el sistema en realidad está configurado para buscar los mx, etc., capaz con una validación básica del lado de la app ya está).
@@ -24,12 +25,14 @@ Error: {"identity_document":"Por favor, introduce un documento válido","result"
 Cuando el result viene en 0 te tiro los campos con error y el error.
 
 **FORGOT PASSWORD:**
+
 url: auth/ajax/forgot_password
 Parámetros:
 login_email
 Respuesta (IDEM que create user)
 
 **EDIT USER:**
+
 url: auth/ajax/edit_user
 Parámetros:
 email
