@@ -18,4 +18,4 @@ Para crear una versión para android:
 
 **ionic build android**
 
-bower install pouchdb
+**bower install pouchdb**
