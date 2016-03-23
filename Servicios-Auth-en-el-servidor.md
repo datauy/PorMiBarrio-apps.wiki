@@ -23,8 +23,34 @@ Error: {"identity_document":"Por favor, introduce un documento válido","result"
 
 Cuando el result viene en 0 te tiro los campos con error y el error.
 
-**FORGOT PASSWORD**:
+**FORGOT PASSWORD:**
 url: auth/ajax/forgot_password
 Parámetros:
 login_email
 Respuesta (IDEM que create user)
+
+**EDIT USER:**
+url: auth/ajax/edit_user
+Parámetros:
+email
+password_sign_in
+
+Otro parámetros que dependen de la acción deseada:
+
+   Redes sociales:
+    twitter_link
+    facebook_link
+    twitter_unlink
+    facebook_unlink
+
+   Cambio de password:
+    change-pass-submit
+    new_password
+    confirm
+
+   Edición:
+    new_email
+    phone
+    identity_document
+    photo
+    name
