@@ -6,7 +6,7 @@ Para crear una versión para android:
 
 **cordova plugin add cordova-plugin-geolocation**
 
-**cordova plugin add cordova-plugin-camera**
+**cordova plugin add https://github.com/apache/cordova-plugin-camera.git**
 
 **cordova plugin add cordova-plugin-filepath**
 
