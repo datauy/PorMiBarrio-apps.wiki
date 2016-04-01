@@ -16,6 +16,6 @@ Para crear una versión para android:
 
 **cordova plugin add cordova-plugin-crosswalk-webview@1.2.0**
 
-**ionic build android**
-
 **bower install pouchdb**
+
+**ionic build android**
