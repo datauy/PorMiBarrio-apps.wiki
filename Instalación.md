@@ -7,6 +7,18 @@
 
 **bower install**
 
+Agregados luego (no incluídos en el .bower)
+
+**bower install pouchdb**
+
+**bower install pouchdb-collate**
+
+**bower install ionic-cache-src**
+
+Usamos gulp
+
 **gulp --build**
+
+Corremos ionic local para probarlo
 
 **ionic serve**
