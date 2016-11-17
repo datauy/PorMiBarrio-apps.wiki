@@ -18,6 +18,4 @@ Para crear una versión para android:
 
 **cordova plugin add cordova-plugin-inappbrowser**
 
-**bower install pouchdb**
-
 **ionic build android**
