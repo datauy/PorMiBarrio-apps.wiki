@@ -1,4 +1,6 @@
-Para crear una versión para android:
+**Para crear una versión para android:**
+
+cordova platform add android
 
 cordova plugin add cordova-plugin-camera
 
