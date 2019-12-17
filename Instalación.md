@@ -2,7 +2,11 @@
 
 - clonar este repositorio en la ubicación deseada
 - luego, parado en la raíz del directorio del repositorio clonado:
+*Verificar paquetes necesarios (dependencias)*
+**Ubuntu 16.04**
+sudo apt-get install node-gyp
 
+*Instalación común*
 **npm install** (en caso de problema de permisos ejecutar con **sudo**)
 
 **bower install**
