@@ -31,4 +31,4 @@ cordova plugin add cordova-plugin-statusbar
 cordova plugin add cordova-plugin-whitelist
 
 
-**ionic build android**
+**ionic cordova build android**
